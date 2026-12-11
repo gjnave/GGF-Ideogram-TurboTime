@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "revision": "d93b2476272e07ca999f8931ed950b7d8691c2ac",
+    "remote": "diffusion_models/ideogram_4.6_int8_convrot.safetensors",
+    "path": "diffusion_models/ideogram_4.6_int8_convrot.safetensors",
+    "bytes": 9588217306,
+    "sha256": "065b12b2ccd96cf7a79a89d8bb8bd932e7fd756b24ed249c980d1a712042d5af"
+  },
+  {
+    "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "revision": "d93b2476272e07ca999f8931ed950b7d8691c2ac",
+    "remote": "text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+    "path": "text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+    "bytes": 9350798360,
+    "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"
+  },
+  {
+    "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "revision": "d93b2476272e07ca999f8931ed950b7d8691c2ac",
+    "remote": "vae/flux2-vae.safetensors",
+    "path": "vae/flux2-vae.safetensors",
+    "bytes": 336211292,
+    "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+  },
+  {
+    "repo": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "revision": "d93b2476272e07ca999f8931ed950b7d8691c2ac",
+    "remote": "loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+    "path": "loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+    "bytes": 840052936,
+    "sha256": "6619532aa6cd3ee869a5efeb7f808b35fbdf48c0e96e52bcba24fdcedf2670c0"
+  },
+  {
+    "repo": "akhaliq/Ideogram-4.6-dev-TurboTime",
+    "revision": "a7d162818ee7f92a3f5a44dbc91aaad69a9cccdb",
+    "remote": "ideogram_4_turbotime_v1.safetensors",
+    "path": "loras/ideogram_4_turbotime_v1.safetensors",
+    "bytes": 846778576,
+    "sha256": "e44a95e54b417d90492538f0bdfdb73be4f2234399035a10fa53f534399672ef"
+  }
+]

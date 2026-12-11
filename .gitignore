@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+runtime/
+outputs/
+engine/models/
+engine/input/
+engine/output/
+engine/user/
+engine/temp/
+engine/.cache/
+

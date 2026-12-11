@@ -1,0 +1,5 @@
+Ideogram 4.6 is provided under and subject to the Ideogram Non-Commercial Model Agreement available at https://github.com/ideogram-oss/ideogram4.6/blob/main/model_licenses/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL. All rights reserved. Copyright © Ideogram, Inc.
+
+Ideogram 4 is provided under and subject to the Ideogram Non-Commercial Model Agreement available at https://github.com/ideogram-oss/ideogram-4/model_licenses/LICENSE-IDEOGRAM-4-NON-COMMERCIAL. All rights reserved. Copyright © Ideogram, Inc.
+
+This is an unofficial community transfer experiment combining Ideogram 4.6 Dev with the Ideogram 4 TurboTime LoRA. The adapter was modified by converting its fused-QKV AI-Toolkit layout to the Diffusers split-Q/K/V layout; no additional training was performed. Evaluation and packaging files identify their changes in their headers or version history. No affiliation, endorsement, approval, or validation by Ideogram, Inc. is implied.

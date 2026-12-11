@@ -19,6 +19,8 @@ body,.gradio-container {background:#07101f !important;color:#e8eef9 !important}
 #ggf-header p {color:#9db0cc;margin:0}
 #ggf-header a {color:#f5b942}
 #ggf-header img {float:right;width:78px;height:78px;object-fit:contain}
+input[type="password"] {background:#0b1628 !important;color:#e8eef9 !important}
+footer {display:none !important}
 button.primary {background:#f5b942 !important;color:#101827 !important;border-color:#f5b942 !important}
 """
 LICENSE_URL = "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"

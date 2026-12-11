@@ -45,6 +45,8 @@ def check_access(token):
         return "Access confirmed. Click Install / resume models."
     except ValueError as error:
         return str(error)
+    except Exception:
+        return "Could not reach Hugging Face. Check your connection and try again."
 
 
 def verified(path, model):
@@ -57,7 +59,8 @@ def verified(path, model):
 def install(token, report):
     token = access(token)
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
-    needed = sum(m["bytes"] for m in CATALOG if not (MODEL_DIR / m["path"]).is_file())
+    needed = sum(m["bytes"] for m in CATALOG if not (MODEL_DIR / m["path"]).is_file()
+                 or (MODEL_DIR / m["path"]).stat().st_size != m["bytes"])
     if shutil.disk_usage(MODEL_DIR).free < needed + 1_000_000_000:
         raise ValueError(f"Free at least {needed / 1e9 + 1:.1f} GB on the installation drive, then retry.")
     for index, model in enumerate(CATALOG):
